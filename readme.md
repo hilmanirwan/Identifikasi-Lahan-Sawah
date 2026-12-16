@@ -1,57 +1,11 @@
-<div align="center">
+# Peta sawah Kecamatan Sambutan · 2022
 
-<h2>Identifikasi lahan sawah</h2>
+## Kelurahan Makroman
 
-<h3 style="color:#444;">
-Pemetaan Batas Lahan Pertanian Pangan Berkelanjutan (LP2B)
-</h3>
+[![Makroman, lembar 1](assets/makroman-01.jpg)](assets/makroman-01.jpg)
 
-<p style="color:#666;">
-Kelurahan Sambutan • Kecamatan Sambutan • Tahun 2022
-</p>
+[![Makroman, lembar 2](assets/makroman-02.jpg)](assets/makroman-02.jpg)
 
-</div>
+## Kelurahan Sambutan
 
----
-
-## 🛰️ Deskripsi Proyek
-
-<div style="
-  border:1px solid #ddd;
-  padding:18px;
-  border-radius:12px;
-  background-color:#f9f9f9;
-  line-height:1.6;
-">
-
-Proyek ini berfokus pada **identifikasi dan pemetaan lahan sawah** dalam rangka mendukung program  
-**Lahan Pertanian Pangan Berkelanjutan (LP2B)** di Kota Samarinda.
-
-### 🎯 Tujuan Proyek:
-- 📊 Mendukung perencanaan tata ruang pertanian
-- 🌾 Melindungi lahan pangan dari alih fungsi lahan
-- 🗺️ Menyediakan data spasial untuk analisis GIS
-- 📍 Menjadi dasar kebijakan pengendalian lahan pertanian berkelanjutan
-
-</div>
-
----
-
----
-
-## 🧭 Output Proyek
-
-- 🗺️ Peta batas LP2B digital
-- 📊 Data spasial lahan sawah
-- 📍 Analisis GIS berbasis lokasi
-- 📄 Dokumentasi peta dalam format layout siap cetak (PDF)
-
----
-
-## 🛠️ Tools & Teknologi
-
-<p align="center">
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white">
-  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white">
-  <img src="https://img.shields.io/badge/Spatial%20Analysis-2E8B57?style=for-the-badge">
-</p>
+[![Sambutan](assets/sambutan.jpg)](assets/sambutan.jpg)
