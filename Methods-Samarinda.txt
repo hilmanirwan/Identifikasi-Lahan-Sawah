@@ -1,0 +1,59 @@
+SAMARINDA | MAPPING RICE FIELD BOUNDARIES IN ARCGIS
+Makroman and Sambutan, Indonesia | 2022
+
+Purpose
+Map field boundaries from survey measurements and compare them with a reference
+layer for sustainable food agriculture land (LP2B). Use simulated or authorized
+data for practice. Keep personal records separate from the spatial layers.
+
+Inputs
+- Village boundaries and an LP2B reference layer.
+- Survey points or lines, field notes and imagery cleared for use.
+  The project used GeoEye-1 imagery from 2022.
+
+1. Prepare the survey table
+Create FIELD_ID, SEQUENCE, X, Y, DATE and STATUS columns. Assign a unique code
+to each field. Number points in order around the perimeter. Record the source
+coordinate system and units. Do not use a person's name as a field code.
+
+2. Import and project the points
+Use Add XY Data in ArcMap and select the coordinate system of the source data.
+For geographic coordinates, X is longitude and Y is latitude. Export the points
+and use Project to transform them to WGS 84 / UTM zone 50S (EPSG 32750) for
+Samarinda. Check their positions against roads and channels in the imagery.
+
+3. Construct polygons
+Run Points To Line with FIELD_ID as the line field and SEQUENCE as the sort
+field. Close each line and run Feature To Polygon. For manual digitizing, turn
+on snapping so adjacent polygons share edges. Verify each output polygon's ID
+against the field notes and restore missing IDs before calculating areas.
+
+4. Check the geometry
+Display transparent polygons over the imagery. Inspect overlaps, duplicate
+polygons, gaps and offsets. A gap may be a road or channel. Flag uncertain
+boundaries for a field check before adjusting them.
+
+5. Measure the overlap with LP2B
+Add AREA_HA as a Double field and use Calculate Geometry to measure hectares.
+Run Intersect on the field and LP2B layers. Create OVERLAP_HA and recalculate
+the area of each output piece. The inherited AREA_HA still describes the
+original field. Sum OVERLAP_HA by FIELD_ID and join the totals to the originals.
+
+Coverage (%) = 100 x total OVERLAP_HA / original AREA_HA
+
+Record zero for a field with no overlap. Check for overlapping reference
+polygons if the result exceeds 100%. Repair zero-area fields before dividing.
+
+Worked example using simulated values
+Field P001 covers 12,500 m², or 1.25 ha. An overlap of 10,000 m² equals 1 ha.
+Coverage is 100 x 1 / 1.25 = 80%. Check the remaining 0.25 ha against survey
+notes before drawing conclusions.
+
+6. Export the maps
+Create a view for each area. Use contrasting outlines and export only the map
+frame as a JPG or PNG. Hide names, labels, legends, attribute tables and title
+blocks. Inspect the full-size export and its metadata for identifying details.
+Confirm that imagery and mapped boundaries may be shared.
+
+Keep survey geometry, area tables and verification notes in the working archive.
+The public examples include two sheets for Makroman and one for Sambutan.
